@@ -1,1 +1,1 @@
-Welcome to the VetWiki wiki!
+If you're here, you're probably the LT.
